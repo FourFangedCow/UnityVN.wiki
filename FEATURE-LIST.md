@@ -28,8 +28,8 @@ The top-level system that maintains all the other parts. Uses a queue filled wit
 ##TEXT MANAGER
 Controls the text on screen. Writing speed, input, skip, etc.
 
-###[COMPLETE]
+####[COMPLETE]
  * Almost Everything
 
-###[UNFINISHED]
+####[UNFINISHED]
  * Expose Writing Variables
