@@ -13,9 +13,11 @@ The top-level system that maintains all the other parts. Uses a queue filled wit
  * Generic Node Queue
  * Generic Nodes
  * Text Nodes
+
 ###[PARTIAL]
  * Plain Text Reading
  * Animation Nodes
  * Input Handling
+
 ###[UNFINISHED]
  * 
