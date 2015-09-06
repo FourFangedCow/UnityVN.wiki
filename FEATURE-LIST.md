@@ -1,13 +1,13 @@
 #VN MANAGER
 Currently the main section of the project, the VN manager will control all aspects of the cutscene portion of the game.
 
-[COMPLETE]
+ [COMPLETE]
 >may be change later, but are considered "finished" and should need no further modification unless additional >features are added.
 
-[PARTIAL] 
+ [PARTIAL] 
 >should be functional, but not to a point where it is considered usable.
 
-[PLANNED] 
+ [PLANNED] 
 >have not been started at all, but will be worked on in the future.
 
 ##SCENE MANAGER
