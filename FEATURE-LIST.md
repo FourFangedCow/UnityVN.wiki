@@ -13,7 +13,7 @@ Currently the main section of the project, the VN manager will control all aspec
 ##SCENE MANAGER
 The top-level system that maintains all the other parts. Uses a queue filled with generic nodes to execute all actions in order. Handles and distributes input.
 ###[COMPLETE]
- * [[Generic Node Queue|TEST]]
+ * [[Generic Node Queue|nodequeue]]
  * Generic Nodes
  * Text Nodes
 
