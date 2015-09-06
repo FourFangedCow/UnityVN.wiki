@@ -24,3 +24,12 @@ The top-level system that maintains all the other parts. Uses a queue filled wit
 
 ###[UNFINISHED]
  * 
+
+##TEXT MANAGER
+Controls the text on screen. Writing speed, input, skip, etc.
+
+###[COMPLETE]
+ * Almost Everything
+
+###[UNFINISHED]
+ * Expose Writing Variables
