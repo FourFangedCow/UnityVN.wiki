@@ -5,7 +5,7 @@ Scene files are loaded by the Scene Manager via a static variable called SceneTo
     #CHARACTER
     ID 		| Identification (String)
     Name 	| Full Name (String)
-    Sprite      | Sprite Directory (String)
+    Sprite  | Sprite Directory (String)
     PosVec 	| Position and Facing (Vector3, bool)
     #END
 Characters must be placed at the top of the file. Only ID, Name, and Sprite are required. If on position is given, the character should default be created off screen (not yet implemented).
