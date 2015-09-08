@@ -2,5 +2,5 @@
 NODE TYPES:
 
 ###MOVEMENT NODE
-    #M | End | Duration
-    #M | Start | End | Duration
+    #M | End (Vector3) | Duration (float)
+    #M | Start (Vector3) | End (Vector3) | Duration (float)
