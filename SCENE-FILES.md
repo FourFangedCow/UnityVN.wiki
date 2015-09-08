@@ -27,6 +27,10 @@ Switched the character give by the Identification to the sprite given.
     #N | Scene Name (String)
 Switches the current scene to the new scene given by Scene Name. This reloads the level.
 
+###BACKGROUND NODE
+    #???
+Nothing yet. This is in, though.
+
 ###END NODE
     #END
 Ends the block. Mostly for debugging, but could be useful in other circumstances.
